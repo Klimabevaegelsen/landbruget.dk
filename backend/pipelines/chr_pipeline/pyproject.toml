@@ -9,7 +9,7 @@ authors = [
     { name = "Your Name", email = "your@email.com" },
 ]
 dependencies = [
-    "zeep~=4.3.3",
+    "zeep>=4.3.3,<5.1.0",
     "certifi>=2026.10.19",
     "click>=8.4.2",
     "lxml>=6.1.1,<6.3",
