@@ -2,7 +2,7 @@
   "mcpServers": {
     "agentlint": {
       "command": "npx",
-      "args": ["-y", "@agent-lint/mcp"]
+      "args": ["-y", "@agent-lint/mcp@0.6.0"]
     }
   }
 }
